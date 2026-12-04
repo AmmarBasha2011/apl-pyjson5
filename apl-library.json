@@ -1,0 +1,20 @@
+{
+  "name": "pyjson5",
+  "package": "pyjson5",
+  "version": "1.0.0",
+  "title": "مكتبة pyjson5 — مكتبة pyjson5 للغة APL للغة APL",
+  "description": "مكتبة pyjson5 للغة APL. كلمات عربية للغة APL تلف حزمة pyjson5.",
+  "entry": "pyjson5_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyjson5"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyjson5"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyjson5"
+}
